@@ -1,0 +1,5 @@
+# Get book details by ISBN (book key 1)
+curl -i http://localhost:5000/isbn/1
+
+# Expected response body (HTTP 200):
+{"author":"Chinua Achebe","title":"Things Fall Apart","reviews":{}}
