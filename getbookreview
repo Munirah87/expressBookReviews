@@ -1,0 +1,5 @@
+# Get reviews for book 1
+curl -i http://localhost:5000/review/1
+
+# Expected response body before any review is added (HTTP 200):
+{}
