@@ -1,0 +1,5 @@
+# Search books by author
+curl -i http://localhost:5000/author/Jane%20Austen
+
+# Expected response body (HTTP 200):
+[{"author":"Jane Austen","title":"Pride and Prejudice","reviews":{}}]
