@@ -1,0 +1,7 @@
+# Register a new user
+curl -i -X POST http://localhost:5000/register \
+  -H "Content-Type: application/json" \
+  -d '{"username":"reviewer1","password":"pass123"}'
+
+# Expected response body on first successful registration (HTTP 201):
+{"message":"User successfully registered. You can now log in."}
