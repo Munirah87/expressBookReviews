@@ -1,0 +1,7 @@
+# Add or update a review for book 1 (requires the login cookie)
+curl -i -b cookies.txt -X PUT http://localhost:5000/customer/auth/review/1 \
+  -H "Content-Type: application/json" \
+  -d '{"review":"Excellent book!"}'
+
+# Expected response body (HTTP 200):
+{"message":"Review successfully added/updated.","reviews":{"reviewer1":"Excellent book!"}}
