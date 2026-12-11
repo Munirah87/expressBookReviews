@@ -1,0 +1,6 @@
+# Verify that this repository is a fork of the IBM starter repository
+curl -s https://api.github.com/repos/Munirah87/expressBookReviews
+
+# In the JSON response, verify:
+# "fork": true
+# "parent": { "full_name": "ibm-developer-skills-network/expressBookReviews" }
